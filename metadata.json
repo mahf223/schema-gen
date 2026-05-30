@@ -1,0 +1,6 @@
+{
+  "name": "Schema Generator by Znitho",
+  "description": "AI-powered structured data schema generator, validator, and optimizer for SEO specialists and website owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
